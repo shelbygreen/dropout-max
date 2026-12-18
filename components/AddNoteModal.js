@@ -32,8 +32,8 @@ export default function AddNoteModal() {
 
   if (!adding) return null;
 
-  function post() {
-    if (addNote({ story, name, contact: wantsContact, number: wantsContact ? number : "" })) {
+  async function post() {
+    if (await addNote({ story, name, contact: wantsContact, number: wantsContact ? number : "" })) {
       setName("");
       setStory("");
       setWantsContact(false);
